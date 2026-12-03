@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02 21:43:52 UTC",
+  "last_updated": "2026-12-03 21:09:23 UTC",
   "market_date": "2026-12-02",
   "data_quality": "partial",
   "missing_off_exchange": [
@@ -26,7 +26,7 @@
     "expected_market_date": "2026-12-02",
     "first_required_session": "2026-11-03",
     "required_sessions": 21,
-    "asof_utc": "2026-12-02T21:41:47.336023+00:00",
+    "asof_utc": "2026-12-03T21:07:21.133301+00:00",
     "publication_buffer_minutes": 30,
     "recovered_tickers": [],
     "closing_quote_recoveries": [],
@@ -43,8 +43,8 @@
       "return": -0.03,
       "change": "-0.19",
       "alpha": 0.0,
-      "volume": 32446810,
-      "rvol": 0.51,
+      "volume": 34491100,
+      "rvol": 0.54,
       "rvolExact": true,
       "signal": "NEUTRAL",
       "market_date": "2026-12-02",
@@ -67,8 +67,8 @@
       "return": -0.56,
       "change": "-3.75",
       "alpha": -0.53,
-      "volume": 34973547,
-      "rvol": 0.57,
+      "volume": 37640400,
+      "rvol": 0.61,
       "rvolExact": true,
       "signal": "NEUTRAL",
       "market_date": "2026-12-02",
@@ -91,7 +91,7 @@
       "return": 0.53,
       "change": "+1.45",
       "alpha": 0.55,
-      "volume": 17669186,
+      "volume": 17863400,
       "rvol": 0.64,
       "rvolExact": true,
       "signal": "NEUTRAL",
@@ -115,8 +115,8 @@
       "return": 0.68,
       "change": "+3.45",
       "alpha": 0.7,
-      "volume": 1803167,
-      "rvol": 0.44,
+      "volume": 1811000,
+      "rvol": 0.45,
       "rvolExact": true,
       "signal": "NEUTRAL",
       "market_date": "2026-12-02",
@@ -141,7 +141,7 @@
       "return": 2.45,
       "change": "+3.93",
       "alpha": 2.48,
-      "volume": 7239300,
+      "volume": 7260300,
       "rvol": 0.78,
       "rvolExact": true,
       "signal": "NEUTRAL",
@@ -165,8 +165,8 @@
       "return": 1.69,
       "change": "+3.05",
       "alpha": 1.71,
-      "volume": 12320434,
-      "rvol": 0.94,
+      "volume": 12367600,
+      "rvol": 0.95,
       "rvolExact": true,
       "signal": "NEUTRAL",
       "market_date": "2026-12-02",
@@ -178,8 +178,8 @@
       "darkPoolAsOf": null,
       "darkPoolSource": "https://chartexchange.com/symbol/nyse-xlv/exchange-volume/",
       "darkPoolMetric": "off_exchange_day_pct",
-      "darkPoolError": "HTTPSConnectionPool(host='chartexchange.com', port=443): Read timed out.",
-      "darkPoolAttempts": 2
+      "darkPoolError": "Ticker-specific off-exchange summary not found",
+      "darkPoolAttempts": 3
     },
     {
       "ticker": "XLU",
@@ -189,8 +189,8 @@
       "return": 1.39,
       "change": "+0.61",
       "alpha": 1.42,
-      "volume": 23810280,
-      "rvol": 0.98,
+      "volume": 24107800,
+      "rvol": 0.99,
       "rvolExact": true,
       "signal": "NEUTRAL",
       "market_date": "2026-12-02",
@@ -213,7 +213,7 @@
       "return": 1.27,
       "change": "+1.15",
       "alpha": 1.3,
-      "volume": 18007531,
+      "volume": 18175700,
       "rvol": 0.83,
       "rvolExact": true,
       "signal": "NEUTRAL",
@@ -226,8 +226,8 @@
       "darkPoolAsOf": null,
       "darkPoolSource": "https://chartexchange.com/symbol/nyse-xlp/exchange-volume/",
       "darkPoolMetric": "off_exchange_day_pct",
-      "darkPoolError": "HTTPSConnectionPool(host='chartexchange.com', port=443): Max retries exceeded with url: /symbol/nyse-xlp/exchange-volume/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='chartexchange.com', port=443) at 0x7f06baa37450>, 'Connection to chartexchange.com timed out. (connect timeout=0.044331272999997395)'))",
-      "darkPoolAttempts": 1
+      "darkPoolError": "Ticker-specific off-exchange summary not found",
+      "darkPoolAttempts": 2
     },
     {
       "ticker": "XLE",
@@ -237,8 +237,8 @@
       "return": 0.87,
       "change": "+0.55",
       "alpha": 0.9,
-      "volume": 23807495,
-      "rvol": 0.67,
+      "volume": 23960700,
+      "rvol": 0.68,
       "rvolExact": true,
       "signal": "NEUTRAL",
       "market_date": "2026-12-02",
@@ -261,8 +261,8 @@
       "return": 0.65,
       "change": "+0.37",
       "alpha": 0.68,
-      "volume": 24856464,
-      "rvol": 0.6,
+      "volume": 25293000,
+      "rvol": 0.61,
       "rvolExact": true,
       "signal": "NEUTRAL",
       "market_date": "2026-12-02",
@@ -285,7 +285,7 @@
       "return": 0.56,
       "change": "+0.17",
       "alpha": 0.58,
-      "volume": 4607931,
+      "volume": 4608400,
       "rvol": 0.87,
       "rvolExact": true,
       "signal": "NEUTRAL",
@@ -309,7 +309,7 @@
       "return": 0.51,
       "change": "+0.86",
       "alpha": 0.53,
-      "volume": 5766743,
+      "volume": 5798200,
       "rvol": 0.61,
       "rvolExact": true,
       "signal": "NEUTRAL",
@@ -333,7 +333,7 @@
       "return": -0.89,
       "change": "-1.47",
       "alpha": -0.86,
-      "volume": 12808177,
+      "volume": 12854000,
       "rvol": 0.77,
       "rvolExact": true,
       "signal": "DISTRIBUTION",
@@ -357,8 +357,8 @@
       "return": -2.51,
       "change": "-11.71",
       "alpha": -2.48,
-      "volume": 8622620,
-      "rvol": 0.64,
+      "volume": 8756200,
+      "rvol": 0.65,
       "rvolExact": true,
       "signal": "DISTRIBUTION",
       "market_date": "2026-12-02",
@@ -422,7 +422,7 @@
           "kind": "AI ETF",
           "date": "2026-12-02",
           "price": 62.87,
-          "volume": 368529,
+          "volume": 370400,
           "rvol": 0.46,
           "returns": {
             "1": -0.88,
@@ -445,7 +445,7 @@
           "kind": "AI ETF",
           "date": "2026-12-02",
           "price": 57.28,
-          "volume": 1384549,
+          "volume": 1384900,
           "rvol": 0.71,
           "returns": {
             "1": -0.31,
@@ -468,8 +468,8 @@
           "kind": "半導體 ETF",
           "date": "2026-12-02",
           "price": 455.42,
-          "volume": 8622620,
-          "rvol": 0.64,
+          "volume": 8756200,
+          "rvol": 0.65,
           "returns": {
             "1": -2.51,
             "5": 6.72,
@@ -491,17 +491,17 @@
           "kind": "股票",
           "date": "2026-12-02",
           "price": 151.72,
-          "volume": 199780943,
-          "rvol": 0.54,
+          "volume": 206435700,
+          "rvol": 0.56,
           "returns": {
-            "1": -3.16,
-            "5": -2.36,
-            "20": -26.6
+            "1": -3.0,
+            "5": -2.2,
+            "20": -26.48
           },
           "vs_spy": {
-            "1": -3.13,
-            "5": -5.15,
-            "20": -24.54
+            "1": -2.98,
+            "5": -4.99,
+            "20": -24.42
           },
           "status": "available",
           "missing_close_dates": [],
@@ -514,8 +514,8 @@
           "kind": "股票",
           "date": "2026-12-02",
           "price": 457.75,
-          "volume": 22541210,
-          "rvol": 0.48,
+          "volume": 23123900,
+          "rvol": 0.49,
           "returns": {
             "1": -1.28,
             "5": 10.76,
@@ -537,8 +537,8 @@
           "kind": "股票",
           "date": "2026-12-02",
           "price": 340.36,
-          "volume": 15758206,
-          "rvol": 0.48,
+          "volume": 17673800,
+          "rvol": 0.54,
           "returns": {
             "1": -0.44,
             "5": 13.05,
@@ -560,8 +560,8 @@
           "kind": "股票",
           "date": "2026-12-02",
           "price": 183.84,
-          "volume": 17303706,
-          "rvol": 0.69,
+          "volume": 18289200,
+          "rvol": 0.73,
           "returns": {
             "1": 1.82,
             "5": 14.06,
@@ -583,8 +583,8 @@
           "kind": "股票",
           "date": "2026-12-02",
           "price": 476.54,
-          "volume": 21973433,
-          "rvol": 0.74,
+          "volume": 22974200,
+          "rvol": 0.78,
           "returns": {
             "1": 0.23,
             "5": -3.95,
@@ -624,8 +624,8 @@
           "kind": "現貨 Bitcoin ETP",
           "date": "2026-12-02",
           "price": 33.72,
-          "volume": 27260417,
-          "rvol": 0.48,
+          "volume": 28300500,
+          "rvol": 0.5,
           "returns": {
             "1": -1.37,
             "5": -0.12,
@@ -647,7 +647,7 @@
           "kind": "現貨 Bitcoin ETP",
           "date": "2026-12-02",
           "price": 51.83,
-          "volume": 2664980,
+          "volume": 2680500,
           "rvol": 0.56,
           "returns": {
             "1": -1.33,
@@ -670,7 +670,7 @@
           "kind": "區塊鏈股票 ETF",
           "date": "2026-12-02",
           "price": 41.61,
-          "volume": 99465,
+          "volume": 99600,
           "rvol": 1.79,
           "returns": {
             "1": 2.04,
@@ -693,8 +693,8 @@
           "kind": "股票",
           "date": "2026-12-02",
           "price": 108.1,
-          "volume": 6194877,
-          "rvol": 0.69,
+          "volume": 6275300,
+          "rvol": 0.7,
           "returns": {
             "1": -1.36,
             "5": 5.62,
@@ -716,8 +716,8 @@
           "kind": "股票",
           "date": "2026-12-02",
           "price": 83.97,
-          "volume": 13002817,
-          "rvol": 0.57,
+          "volume": 13429500,
+          "rvol": 0.59,
           "returns": {
             "1": -1.66,
             "5": 8.28,
@@ -739,7 +739,7 @@
           "kind": "股票",
           "date": "2026-12-02",
           "price": 6.39,
-          "volume": 38085651,
+          "volume": 38223900,
           "rvol": 0.94,
           "returns": {
             "1": 3.57,
@@ -762,8 +762,8 @@
           "kind": "股票",
           "date": "2026-12-02",
           "price": 20.71,
-          "volume": 15422997,
-          "rvol": 0.51,
+          "volume": 15574600,
+          "rvol": 0.52,
           "returns": {
             "1": 4.12,
             "5": 26.74,
@@ -927,6 +927,12 @@
         "nav": 63.3,
         "shares": 53800000,
         "source": "https://www.ishares.com/us/products/297905/ishares-future-ai-tech-etf"
+      },
+      {
+        "date": "2026-12-02",
+        "nav": 62.78,
+        "shares": 54325000,
+        "source": "https://www.ishares.com/us/products/297905/ishares-future-ai-tech-etf"
       }
     ],
     "IBIT": [
@@ -1073,44 +1079,50 @@
         "nav": 34.23,
         "shares": 1292680000,
         "source": "https://www.ishares.com/us/products/333011/ishares-bitcoin-trust-etf"
+      },
+      {
+        "date": "2026-12-02",
+        "nav": 33.76,
+        "shares": 1281040000,
+        "source": "https://www.ishares.com/us/products/333011/ishares-bitcoin-trust-etf"
       }
     ]
   },
   "issuer_flows": {
     "ARTY": {
       "5": {
-        "usd": 21338250,
+        "usd": 45714750,
         "status": "available",
         "observations": 6,
         "required": 6,
-        "start": "2026-11-23",
-        "end": "2026-12-01"
+        "start": "2026-11-24",
+        "end": "2026-12-02"
       },
       "20": {
-        "usd": 30689250,
+        "usd": 63648750,
         "status": "available",
         "observations": 21,
         "required": 21,
-        "start": "2026-11-02",
-        "end": "2026-12-01"
+        "start": "2026-11-03",
+        "end": "2026-12-02"
       }
     },
     "IBIT": {
       "5": {
-        "usd": -1746309600,
+        "usd": -1643064800,
         "status": "available",
         "observations": 6,
         "required": 6,
-        "start": "2026-11-23",
-        "end": "2026-12-01"
+        "start": "2026-11-24",
+        "end": "2026-12-02"
       },
       "20": {
-        "usd": -5183852800,
+        "usd": -5167018800,
         "status": "available",
         "observations": 21,
         "required": 21,
-        "start": "2026-11-02",
-        "end": "2026-12-01"
+        "start": "2026-11-03",
+        "end": "2026-12-02"
       }
     }
   },
