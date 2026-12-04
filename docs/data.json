@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04 10:47:57 UTC",
+  "last_updated": "2026-12-04 11:08:04 UTC",
   "market_date": "2026-12-03",
   "data_quality": "partial",
   "missing_off_exchange": [
@@ -26,7 +26,7 @@
     "expected_market_date": "2026-12-03",
     "first_required_session": "2026-11-04",
     "required_sessions": 21,
-    "asof_utc": "2026-12-04T10:45:52.898037+00:00",
+    "asof_utc": "2026-12-04T11:06:02.445695+00:00",
     "publication_buffer_minutes": 30,
     "recovered_tickers": [],
     "closing_quote_recoveries": [],
@@ -298,8 +298,8 @@
       "darkPoolAsOf": null,
       "darkPoolSource": "https://chartexchange.com/symbol/nyse-xlp/exchange-volume/",
       "darkPoolMetric": "off_exchange_day_pct",
-      "darkPoolError": "Ticker-specific off-exchange summary not found",
-      "darkPoolAttempts": 2
+      "darkPoolError": "HTTPSConnectionPool(host='chartexchange.com', port=443): Read timed out. (read timeout=0.03240337850002106)",
+      "darkPoolAttempts": 1
     },
     {
       "ticker": "XLV",
@@ -322,7 +322,7 @@
       "darkPoolAsOf": null,
       "darkPoolSource": "https://chartexchange.com/symbol/nyse-xlv/exchange-volume/",
       "darkPoolMetric": "off_exchange_day_pct",
-      "darkPoolError": "Ticker-specific off-exchange summary not found",
+      "darkPoolError": "HTTPSConnectionPool(host='chartexchange.com', port=443): Read timed out. (read timeout=0.06718882650000069)",
       "darkPoolAttempts": 3
     },
     {
