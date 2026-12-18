@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18 00:57:09 UTC",
+  "last_updated": "2026-12-18 05:35:48 UTC",
   "market_date": "2026-12-17",
   "data_quality": "partial",
   "missing_off_exchange": [
@@ -26,7 +26,7 @@
     "expected_market_date": "2026-12-17",
     "first_required_session": "2026-11-18",
     "required_sessions": 21,
-    "asof_utc": "2026-12-18T00:55:08.669876+00:00",
+    "asof_utc": "2026-12-18T05:33:47.393969+00:00",
     "publication_buffer_minutes": 30,
     "recovered_tickers": [],
     "closing_quote_recoveries": [],
@@ -43,8 +43,8 @@
       "return": 3.3,
       "change": "+22.99",
       "alpha": 0.0,
-      "volume": 74581650,
-      "rvol": 1.23,
+      "volume": 75666100,
+      "rvol": 1.24,
       "rvolExact": true,
       "signal": "NEUTRAL",
       "market_date": "2026-12-17",
@@ -67,8 +67,8 @@
       "return": 4.45,
       "change": "+28.45",
       "alpha": 1.15,
-      "volume": 58032734,
-      "rvol": 1.05,
+      "volume": 59438000,
+      "rvol": 1.08,
       "rvolExact": true,
       "signal": "NEUTRAL",
       "market_date": "2026-12-17",
@@ -91,8 +91,8 @@
       "return": 2.47,
       "change": "+6.38",
       "alpha": -0.83,
-      "volume": 29127950,
-      "rvol": 1.09,
+      "volume": 29691200,
+      "rvol": 1.11,
       "rvolExact": true,
       "signal": "DISTRIBUTION",
       "market_date": "2026-12-17",
@@ -115,8 +115,8 @@
       "return": 2.25,
       "change": "+10.80",
       "alpha": -1.05,
-      "volume": 3374209,
-      "rvol": 1.04,
+      "volume": 3530400,
+      "rvol": 1.09,
       "rvolExact": true,
       "signal": "DISTRIBUTION",
       "market_date": "2026-12-17",
@@ -141,8 +141,8 @@
       "return": 8.33,
       "change": "+35.99",
       "alpha": 5.02,
-      "volume": 14082950,
-      "rvol": 1.27,
+      "volume": 14261300,
+      "rvol": 1.29,
       "rvolExact": true,
       "signal": "ACCUMULATION",
       "market_date": "2026-12-17",
@@ -165,7 +165,7 @@
       "return": 5.71,
       "change": "+8.94",
       "alpha": 2.41,
-      "volume": 15193726,
+      "volume": 15244600,
       "rvol": 0.99,
       "rvolExact": true,
       "signal": "NEUTRAL",
@@ -189,8 +189,8 @@
       "return": 5.03,
       "change": "+1.44",
       "alpha": 1.72,
-      "volume": 3905068,
-      "rvol": 0.83,
+      "volume": 3978600,
+      "rvol": 0.85,
       "rvolExact": true,
       "signal": "NEUTRAL",
       "market_date": "2026-12-17",
@@ -213,8 +213,8 @@
       "return": 2.62,
       "change": "+1.50",
       "alpha": -0.68,
-      "volume": 29498375,
-      "rvol": 0.92,
+      "volume": 29960600,
+      "rvol": 0.93,
       "rvolExact": true,
       "signal": "NEUTRAL",
       "market_date": "2026-12-17",
@@ -237,7 +237,7 @@
       "return": 2.57,
       "change": "+4.02",
       "alpha": -0.73,
-      "volume": 8301588,
+      "volume": 8303500,
       "rvol": 1.01,
       "rvolExact": true,
       "signal": "NEUTRAL",
@@ -261,7 +261,7 @@
       "return": 2.2,
       "change": "+3.52",
       "alpha": -1.1,
-      "volume": 9041675,
+      "volume": 9045700,
       "rvol": 0.96,
       "rvolExact": true,
       "signal": "DISTRIBUTION",
@@ -285,8 +285,8 @@
       "return": 2.03,
       "change": "+1.08",
       "alpha": -1.27,
-      "volume": 44672477,
-      "rvol": 1.01,
+      "volume": 45110500,
+      "rvol": 1.02,
       "rvolExact": true,
       "signal": "DISTRIBUTION",
       "market_date": "2026-12-17",
@@ -309,8 +309,8 @@
       "return": 1.81,
       "change": "+0.76",
       "alpha": -1.49,
-      "volume": 24711486,
-      "rvol": 1.04,
+      "volume": 24940800,
+      "rvol": 1.05,
       "rvolExact": true,
       "signal": "DISTRIBUTION",
       "market_date": "2026-12-17",
@@ -333,8 +333,8 @@
       "return": 0.83,
       "change": "+1.46",
       "alpha": -2.47,
-      "volume": 11348853,
-      "rvol": 0.88,
+      "volume": 11362100,
+      "rvol": 0.89,
       "rvolExact": true,
       "signal": "DISTRIBUTION",
       "market_date": "2026-12-17",
@@ -357,8 +357,8 @@
       "return": 0.34,
       "change": "+0.30",
       "alpha": -2.96,
-      "volume": 13403087,
-      "rvol": 0.69,
+      "volume": 13554300,
+      "rvol": 0.7,
       "rvolExact": true,
       "signal": "DISTRIBUTION",
       "market_date": "2026-12-17",
@@ -437,30 +437,26 @@
           "status": "available",
           "missing_close_dates": [],
           "missing_volume_dates": [],
-          "source": "yahoo_adjusted_daily_history"
+          "source": "yahoo_closing_quote",
+          "priceRecovery": {
+            "ticker": "ARTY",
+            "market_date": "2026-12-17",
+            "method": "yahoo_regular_market_quote_at_exact_close",
+            "quote_time_utc": "2026-12-17T21:00:00+00:00",
+            "source_field": "meta.regularMarketPrice",
+            "price": 56.95,
+            "reason": "daily Close and Adj Close were null",
+            "adjustment_basis": "latest session factor 1; prior adjusted series from same response",
+            "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/ARTY"
+          }
         },
         {
           "ticker": "AIQ",
           "name": "AIQ",
           "kind": "AI ETF",
           "date": "2026-12-17",
-          "price": 58.15,
-          "volume": 1698604,
-          "rvol": 1.05,
-          "returns": {
-            "1": 4.3,
-            "5": 6.29,
-            "20": 4.16
-          },
-          "vs_spy": {
-            "1": 1.0,
-            "5": 4.06,
-            "20": 5.67
-          },
-          "status": "available",
-          "missing_close_dates": [],
-          "missing_volume_dates": [],
-          "source": "yahoo_adjusted_daily_history"
+          "status": "unavailable",
+          "error": "Closing quote is stale, intraday, or after-hours"
         },
         {
           "ticker": "SMH",
@@ -468,8 +464,8 @@
           "kind": "半導體 ETF",
           "date": "2026-12-17",
           "price": 468.28,
-          "volume": 14082950,
-          "rvol": 1.27,
+          "volume": 14261300,
+          "rvol": 1.29,
           "returns": {
             "1": 8.33,
             "5": 13.25,
@@ -491,8 +487,8 @@
           "kind": "股票",
           "date": "2026-12-17",
           "price": 137.77,
-          "volume": 382040245,
-          "rvol": 1.16,
+          "volume": 386340900,
+          "rvol": 1.18,
           "returns": {
             "1": 11.75,
             "5": 9.72,
@@ -514,8 +510,8 @@
           "kind": "股票",
           "date": "2026-12-17",
           "price": 507.18,
-          "volume": 30957873,
-          "rvol": 0.9,
+          "volume": 31193000,
+          "rvol": 0.91,
           "returns": {
             "1": 11.6,
             "5": 24.48,
@@ -537,8 +533,8 @@
           "kind": "股票",
           "date": "2026-12-17",
           "price": 389.05,
-          "volume": 41039347,
-          "rvol": 1.23,
+          "volume": 42499900,
+          "rvol": 1.27,
           "returns": {
             "1": 7.87,
             "5": 20.58,
@@ -559,23 +555,8 @@
           "name": "Palantir",
           "kind": "股票",
           "date": "2026-12-17",
-          "price": 194.8,
-          "volume": 19848171,
-          "rvol": 0.99,
-          "returns": {
-            "1": 6.47,
-            "5": 7.7,
-            "20": 24.34
-          },
-          "vs_spy": {
-            "1": 3.17,
-            "5": 5.48,
-            "20": 25.85
-          },
-          "status": "available",
-          "missing_close_dates": [],
-          "missing_volume_dates": [],
-          "source": "yahoo_adjusted_daily_history"
+          "status": "unavailable",
+          "error": "Closing quote is stale, intraday, or after-hours"
         },
         {
           "ticker": "MSFT",
@@ -583,8 +564,8 @@
           "kind": "股票",
           "date": "2026-12-17",
           "price": 439.2,
-          "volume": 35083352,
-          "rvol": 1.26,
+          "volume": 35551100,
+          "rvol": 1.28,
           "returns": {
             "1": 4.0,
             "5": -0.54,
@@ -623,23 +604,8 @@
           "name": "IBIT",
           "kind": "現貨 Bitcoin ETP",
           "date": "2026-12-17",
-          "price": 26.05,
-          "volume": 64044507,
-          "rvol": 0.73,
-          "returns": {
-            "1": 5.21,
-            "5": -2.64,
-            "20": -26.33
-          },
-          "vs_spy": {
-            "1": 1.91,
-            "5": -4.86,
-            "20": -24.81
-          },
-          "status": "available",
-          "missing_close_dates": [],
-          "missing_volume_dates": [],
-          "source": "yahoo_adjusted_daily_history"
+          "status": "unavailable",
+          "error": "Closing quote is stale, intraday, or after-hours"
         },
         {
           "ticker": "FBTC",
@@ -662,53 +628,34 @@
           "status": "available",
           "missing_close_dates": [],
           "missing_volume_dates": [],
-          "source": "yahoo_adjusted_daily_history"
+          "source": "yahoo_closing_quote",
+          "priceRecovery": {
+            "ticker": "FBTC",
+            "market_date": "2026-12-17",
+            "method": "yahoo_regular_market_quote_at_exact_close",
+            "quote_time_utc": "2026-12-17T21:00:00+00:00",
+            "source_field": "meta.regularMarketPrice",
+            "price": 40.03,
+            "reason": "daily Close and Adj Close were null",
+            "adjustment_basis": "latest session factor 1; prior adjusted series from same response",
+            "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/FBTC"
+          }
         },
         {
           "ticker": "BKCH",
           "name": "BKCH",
           "kind": "區塊鏈股票 ETF",
           "date": "2026-12-17",
-          "price": 36.05,
-          "volume": 66730,
-          "rvol": 0.96,
-          "returns": {
-            "1": 8.39,
-            "5": -0.14,
-            "20": -12.88
-          },
-          "vs_spy": {
-            "1": 5.09,
-            "5": -2.36,
-            "20": -11.37
-          },
-          "status": "available",
-          "missing_close_dates": [],
-          "missing_volume_dates": [],
-          "source": "yahoo_adjusted_daily_history"
+          "status": "unavailable",
+          "error": "Closing quote is stale, intraday, or after-hours"
         },
         {
           "ticker": "COIN",
           "name": "Coinbase",
           "kind": "股票",
           "date": "2026-12-17",
-          "price": 92.87,
-          "volume": 9203188,
-          "rvol": 0.86,
-          "returns": {
-            "1": 7.28,
-            "5": -7.67,
-            "20": -15.96
-          },
-          "vs_spy": {
-            "1": 3.97,
-            "5": -9.9,
-            "20": -14.45
-          },
-          "status": "available",
-          "missing_close_dates": [],
-          "missing_volume_dates": [],
-          "source": "yahoo_adjusted_daily_history"
+          "status": "unavailable",
+          "error": "Closing quote is stale, intraday, or after-hours"
         },
         {
           "ticker": "MSTR",
@@ -716,8 +663,8 @@
           "kind": "股票",
           "date": "2026-12-17",
           "price": 58.8,
-          "volume": 37673412,
-          "rvol": 1.04,
+          "volume": 38115700,
+          "rvol": 1.05,
           "returns": {
             "1": 9.64,
             "5": -8.6,
@@ -738,46 +685,16 @@
           "name": "MARA",
           "kind": "股票",
           "date": "2026-12-17",
-          "price": 4.7,
-          "volume": 28763896,
-          "rvol": 0.75,
-          "returns": {
-            "1": 8.05,
-            "5": -7.48,
-            "20": -28.35
-          },
-          "vs_spy": {
-            "1": 4.74,
-            "5": -9.7,
-            "20": -26.84
-          },
-          "status": "available",
-          "missing_close_dates": [],
-          "missing_volume_dates": [],
-          "source": "yahoo_adjusted_daily_history"
+          "status": "unavailable",
+          "error": "Closing quote is stale, intraday, or after-hours"
         },
         {
           "ticker": "RIOT",
           "name": "Riot Platforms",
           "kind": "股票",
           "date": "2026-12-17",
-          "price": 17.52,
-          "volume": 13276253,
-          "rvol": 0.67,
-          "returns": {
-            "1": 4.66,
-            "5": -1.63,
-            "20": -3.95
-          },
-          "vs_spy": {
-            "1": 1.36,
-            "5": -3.85,
-            "20": -2.43
-          },
-          "status": "available",
-          "missing_close_dates": [],
-          "missing_volume_dates": [],
-          "source": "yahoo_adjusted_daily_history"
+          "status": "unavailable",
+          "error": "Closing quote is stale, intraday, or after-hours"
         }
       ]
     }
@@ -1067,6 +984,12 @@
         "nav": 24.76,
         "shares": 1244080000,
         "source": "https://www.ishares.com/us/products/333011/ishares-bitcoin-trust-etf"
+      },
+      {
+        "date": "2026-12-17",
+        "nav": 26.02,
+        "shares": 1239200000,
+        "source": "https://www.ishares.com/us/products/333011/ishares-bitcoin-trust-etf"
       }
     ]
   },
@@ -1095,16 +1018,16 @@
         "status": "insufficient_history",
         "observations": 5,
         "required": 6,
-        "start": "2026-12-09",
-        "end": "2026-12-16"
+        "start": "2026-12-10",
+        "end": "2026-12-17"
       },
       "20": {
         "usd": null,
         "status": "insufficient_history",
         "observations": 20,
         "required": 21,
-        "start": "2026-11-17",
-        "end": "2026-12-16"
+        "start": "2026-11-18",
+        "end": "2026-12-17"
       }
     }
   },
