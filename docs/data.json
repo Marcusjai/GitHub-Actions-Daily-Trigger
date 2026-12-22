@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22 02:51:56 UTC",
+  "last_updated": "2026-12-22 03:24:44 UTC",
   "market_date": "2026-12-21",
   "data_quality": "partial",
   "missing_off_exchange": [
@@ -26,7 +26,7 @@
     "expected_market_date": "2026-12-21",
     "first_required_session": "2026-11-20",
     "required_sessions": 21,
-    "asof_utc": "2026-12-22T02:49:55.278396+00:00",
+    "asof_utc": "2026-12-22T03:22:41.063059+00:00",
     "publication_buffer_minutes": 30,
     "recovered_tickers": [],
     "closing_quote_recoveries": [],
@@ -371,7 +371,7 @@
       "darkPoolSource": "https://chartexchange.com/symbol/nyse-xlp/exchange-volume/",
       "darkPoolMetric": "off_exchange_day_pct",
       "darkPoolError": "Ticker-specific off-exchange summary not found",
-      "darkPoolAttempts": 2
+      "darkPoolAttempts": 1
     }
   ],
   "asof": "2026-12-21",
