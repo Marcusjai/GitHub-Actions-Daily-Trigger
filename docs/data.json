@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23 01:39:32 UTC",
+  "last_updated": "2026-12-23 02:37:10 UTC",
   "market_date": "2026-12-22",
   "data_quality": "partial",
   "missing_off_exchange": [
@@ -26,7 +26,7 @@
     "expected_market_date": "2026-12-22",
     "first_required_session": "2026-11-23",
     "required_sessions": 21,
-    "asof_utc": "2026-12-23T01:35:36.219820+00:00",
+    "asof_utc": "2026-12-23T02:33:12.652541+00:00",
     "publication_buffer_minutes": 30,
     "recovered_tickers": [
       "SPY",
@@ -415,7 +415,7 @@
       "darkPoolSource": "https://chartexchange.com/symbol/nyse-xlp/exchange-volume/",
       "darkPoolMetric": "off_exchange_day_pct",
       "darkPoolError": "Ticker-specific off-exchange summary not found",
-      "darkPoolAttempts": 3
+      "darkPoolAttempts": 2
     },
     {
       "ticker": "XLU",
@@ -520,7 +520,7 @@
       "darkPoolSource": "https://chartexchange.com/symbol/nyse-xlv/exchange-volume/",
       "darkPoolMetric": "off_exchange_day_pct",
       "darkPoolError": "Ticker-specific off-exchange summary not found",
-      "darkPoolAttempts": 3
+      "darkPoolAttempts": 2
     },
     {
       "ticker": "XLI",
