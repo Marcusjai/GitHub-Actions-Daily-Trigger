@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25 01:39:00 UTC",
+  "last_updated": "2026-12-25 02:40:56 UTC",
   "market_date": "2026-12-24",
   "data_quality": "partial",
   "missing_off_exchange": [
@@ -26,180 +26,10 @@
     "expected_market_date": "2026-12-24",
     "first_required_session": "2026-11-25",
     "required_sessions": 21,
-    "asof_utc": "2026-12-25T01:35:02.347717+00:00",
+    "asof_utc": "2026-12-25T02:38:57.935254+00:00",
     "publication_buffer_minutes": 30,
-    "recovered_tickers": [
-      "SPY",
-      "QQQ",
-      "IWM",
-      "DIA",
-      "SMH",
-      "URA",
-      "XLU",
-      "XLK",
-      "XLI",
-      "XLF",
-      "XBI",
-      "XLE",
-      "XLV",
-      "XLP"
-    ],
-    "closing_quote_recoveries": [
-      {
-        "ticker": "SPY",
-        "market_date": "2026-12-24",
-        "method": "yahoo_regular_market_quote_at_exact_close",
-        "quote_time_utc": "2026-12-24T18:00:00+00:00",
-        "source_field": "meta.regularMarketPrice",
-        "price": 740.23,
-        "reason": "daily Close and Adj Close were null",
-        "adjustment_basis": "latest session factor 1; prior adjusted series from same response",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/SPY"
-      },
-      {
-        "ticker": "QQQ",
-        "market_date": "2026-12-24",
-        "method": "yahoo_regular_market_quote_at_exact_close",
-        "quote_time_utc": "2026-12-24T18:00:00+00:00",
-        "source_field": "meta.regularMarketPrice",
-        "price": 680.84,
-        "reason": "daily Close and Adj Close were null",
-        "adjustment_basis": "latest session factor 1; prior adjusted series from same response",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/QQQ"
-      },
-      {
-        "ticker": "IWM",
-        "market_date": "2026-12-24",
-        "method": "yahoo_regular_market_quote_at_exact_close",
-        "quote_time_utc": "2026-12-24T18:00:00+00:00",
-        "source_field": "meta.regularMarketPrice",
-        "price": 268.07,
-        "reason": "daily Close and Adj Close were null",
-        "adjustment_basis": "latest session factor 1; prior adjusted series from same response",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/IWM"
-      },
-      {
-        "ticker": "DIA",
-        "market_date": "2026-12-24",
-        "method": "yahoo_regular_market_quote_at_exact_close",
-        "quote_time_utc": "2026-12-24T18:00:00+00:00",
-        "source_field": "meta.regularMarketPrice",
-        "price": 504.53,
-        "reason": "daily Close and Adj Close were null",
-        "adjustment_basis": "latest session factor 1; prior adjusted series from same response",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/DIA"
-      },
-      {
-        "ticker": "SMH",
-        "market_date": "2026-12-24",
-        "method": "yahoo_regular_market_quote_at_exact_close",
-        "quote_time_utc": "2026-12-24T18:00:00+00:00",
-        "source_field": "meta.regularMarketPrice",
-        "price": 448.65,
-        "reason": "daily Close and Adj Close were null",
-        "adjustment_basis": "latest session factor 1; prior adjusted series from same response",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/SMH"
-      },
-      {
-        "ticker": "URA",
-        "market_date": "2026-12-24",
-        "method": "yahoo_regular_market_quote_at_exact_close",
-        "quote_time_utc": "2026-12-24T18:00:00+00:00",
-        "source_field": "meta.regularMarketPrice",
-        "price": 30.71,
-        "reason": "daily Close and Adj Close were null",
-        "adjustment_basis": "latest session factor 1; prior adjusted series from same response",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/URA"
-      },
-      {
-        "ticker": "XLU",
-        "market_date": "2026-12-24",
-        "method": "yahoo_regular_market_quote_at_exact_close",
-        "quote_time_utc": "2026-12-24T18:00:00+00:00",
-        "source_field": "meta.regularMarketPrice",
-        "price": 43.69,
-        "reason": "daily Close and Adj Close were null",
-        "adjustment_basis": "latest session factor 1; prior adjusted series from same response",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/XLU"
-      },
-      {
-        "ticker": "XLK",
-        "market_date": "2026-12-24",
-        "method": "yahoo_regular_market_quote_at_exact_close",
-        "quote_time_utc": "2026-12-24T18:00:00+00:00",
-        "source_field": "meta.regularMarketPrice",
-        "price": 167.56,
-        "reason": "daily Close and Adj Close were null",
-        "adjustment_basis": "latest session factor 1; prior adjusted series from same response",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/XLK"
-      },
-      {
-        "ticker": "XLI",
-        "market_date": "2026-12-24",
-        "method": "yahoo_regular_market_quote_at_exact_close",
-        "quote_time_utc": "2026-12-24T18:00:00+00:00",
-        "source_field": "meta.regularMarketPrice",
-        "price": 169.66,
-        "reason": "daily Close and Adj Close were null",
-        "adjustment_basis": "latest session factor 1; prior adjusted series from same response",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/XLI"
-      },
-      {
-        "ticker": "XLF",
-        "market_date": "2026-12-24",
-        "method": "yahoo_regular_market_quote_at_exact_close",
-        "quote_time_utc": "2026-12-24T18:00:00+00:00",
-        "source_field": "meta.regularMarketPrice",
-        "price": 56.1,
-        "reason": "daily Close and Adj Close were null",
-        "adjustment_basis": "latest session factor 1; prior adjusted series from same response",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/XLF"
-      },
-      {
-        "ticker": "XBI",
-        "market_date": "2026-12-24",
-        "method": "yahoo_regular_market_quote_at_exact_close",
-        "quote_time_utc": "2026-12-24T18:00:00+00:00",
-        "source_field": "meta.regularMarketPrice",
-        "price": 157.14,
-        "reason": "daily Close and Adj Close were null",
-        "adjustment_basis": "latest session factor 1; prior adjusted series from same response",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/XBI"
-      },
-      {
-        "ticker": "XLE",
-        "market_date": "2026-12-24",
-        "method": "yahoo_regular_market_quote_at_exact_close",
-        "quote_time_utc": "2026-12-24T18:00:00+00:00",
-        "source_field": "meta.regularMarketPrice",
-        "price": 62.08,
-        "reason": "daily Close and Adj Close were null",
-        "adjustment_basis": "latest session factor 1; prior adjusted series from same response",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/XLE"
-      },
-      {
-        "ticker": "XLV",
-        "market_date": "2026-12-24",
-        "method": "yahoo_regular_market_quote_at_exact_close",
-        "quote_time_utc": "2026-12-24T18:00:00+00:00",
-        "source_field": "meta.regularMarketPrice",
-        "price": 181.48,
-        "reason": "daily Close and Adj Close were null",
-        "adjustment_basis": "latest session factor 1; prior adjusted series from same response",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/XLV"
-      },
-      {
-        "ticker": "XLP",
-        "market_date": "2026-12-24",
-        "method": "yahoo_regular_market_quote_at_exact_close",
-        "quote_time_utc": "2026-12-24T18:00:00+00:00",
-        "source_field": "meta.regularMarketPrice",
-        "price": 89.01,
-        "reason": "daily Close and Adj Close were null",
-        "adjustment_basis": "latest session factor 1; prior adjusted series from same response",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/XLP"
-      }
-    ],
+    "recovered_tickers": [],
+    "closing_quote_recoveries": [],
     "historical_recoveries": [],
     "missing_required_observations": 0,
     "fill_policy": "no estimates or forward fill; latest close may use an exact-timestamp Yahoo closing quote; a prior published Yahoo daily observation may be reused only with corporate-action and minute-bar corroboration. Legacy daily volume stays an interval until exact source volume is available."
@@ -213,24 +43,13 @@
       "return": 0.79,
       "change": "+5.79",
       "alpha": 0.0,
-      "volume": 27997541,
+      "volume": 27997500,
       "rvol": 0.51,
       "rvolExact": true,
       "signal": "NEUTRAL",
       "market_date": "2026-12-24",
       "rvolLookback": 20,
-      "priceSource": "yahoo_closing_quote",
-      "priceRecovery": {
-        "ticker": "SPY",
-        "market_date": "2026-12-24",
-        "method": "yahoo_regular_market_quote_at_exact_close",
-        "quote_time_utc": "2026-12-24T18:00:00+00:00",
-        "source_field": "meta.regularMarketPrice",
-        "price": 740.23,
-        "reason": "daily Close and Adj Close were null",
-        "adjustment_basis": "latest session factor 1; prior adjusted series from same response",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/SPY"
-      },
+      "priceSource": "yahoo_adjusted_daily_history",
       "darkPool": null,
       "darkPoolStatus": "unavailable",
       "darkPoolDate": null,
@@ -248,24 +67,13 @@
       "return": 0.53,
       "change": "+3.58",
       "alpha": -0.26,
-      "volume": 18437086,
+      "volume": 18437100,
       "rvol": 0.39,
       "rvolExact": true,
       "signal": "NEUTRAL",
       "market_date": "2026-12-24",
       "rvolLookback": 20,
-      "priceSource": "yahoo_closing_quote",
-      "priceRecovery": {
-        "ticker": "QQQ",
-        "market_date": "2026-12-24",
-        "method": "yahoo_regular_market_quote_at_exact_close",
-        "quote_time_utc": "2026-12-24T18:00:00+00:00",
-        "source_field": "meta.regularMarketPrice",
-        "price": 680.84,
-        "reason": "daily Close and Adj Close were null",
-        "adjustment_basis": "latest session factor 1; prior adjusted series from same response",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/QQQ"
-      },
+      "priceSource": "yahoo_adjusted_daily_history",
       "darkPool": null,
       "darkPoolStatus": "unavailable",
       "darkPoolDate": null,
@@ -283,24 +91,13 @@
       "return": 0.49,
       "change": "+1.30",
       "alpha": -0.3,
-      "volume": 8416226,
+      "volume": 8416200,
       "rvol": 0.35,
       "rvolExact": true,
       "signal": "NEUTRAL",
       "market_date": "2026-12-24",
       "rvolLookback": 20,
-      "priceSource": "yahoo_closing_quote",
-      "priceRecovery": {
-        "ticker": "IWM",
-        "market_date": "2026-12-24",
-        "method": "yahoo_regular_market_quote_at_exact_close",
-        "quote_time_utc": "2026-12-24T18:00:00+00:00",
-        "source_field": "meta.regularMarketPrice",
-        "price": 268.07,
-        "reason": "daily Close and Adj Close were null",
-        "adjustment_basis": "latest session factor 1; prior adjusted series from same response",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/IWM"
-      },
+      "priceSource": "yahoo_adjusted_daily_history",
       "darkPool": null,
       "darkPoolStatus": "unavailable",
       "darkPoolDate": null,
@@ -318,24 +115,13 @@
       "return": 0.87,
       "change": "+4.36",
       "alpha": 0.08,
-      "volume": 1342605,
+      "volume": 1342600,
       "rvol": 0.48,
       "rvolExact": true,
       "signal": "NEUTRAL",
       "market_date": "2026-12-24",
       "rvolLookback": 20,
-      "priceSource": "yahoo_closing_quote",
-      "priceRecovery": {
-        "ticker": "DIA",
-        "market_date": "2026-12-24",
-        "method": "yahoo_regular_market_quote_at_exact_close",
-        "quote_time_utc": "2026-12-24T18:00:00+00:00",
-        "source_field": "meta.regularMarketPrice",
-        "price": 504.53,
-        "reason": "daily Close and Adj Close were null",
-        "adjustment_basis": "latest session factor 1; prior adjusted series from same response",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/DIA"
-      },
+      "priceSource": "yahoo_adjusted_daily_history",
       "darkPool": null,
       "darkPoolStatus": "unavailable",
       "darkPoolDate": null,
@@ -355,24 +141,13 @@
       "return": 1.04,
       "change": "+0.58",
       "alpha": 0.26,
-      "volume": 12018740,
+      "volume": 12018700,
       "rvol": 0.3,
       "rvolExact": true,
       "signal": "NEUTRAL",
       "market_date": "2026-12-24",
       "rvolLookback": 20,
-      "priceSource": "yahoo_closing_quote",
-      "priceRecovery": {
-        "ticker": "XLF",
-        "market_date": "2026-12-24",
-        "method": "yahoo_regular_market_quote_at_exact_close",
-        "quote_time_utc": "2026-12-24T18:00:00+00:00",
-        "source_field": "meta.regularMarketPrice",
-        "price": 56.1,
-        "reason": "daily Close and Adj Close were null",
-        "adjustment_basis": "latest session factor 1; prior adjusted series from same response",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/XLF"
-      },
+      "priceSource": "yahoo_adjusted_daily_history",
       "darkPool": null,
       "darkPoolStatus": "unavailable",
       "darkPoolDate": null,
@@ -390,24 +165,13 @@
       "return": 0.96,
       "change": "+1.72",
       "alpha": 0.17,
-      "volume": 3405934,
+      "volume": 3405900,
       "rvol": 0.3,
       "rvolExact": true,
       "signal": "NEUTRAL",
       "market_date": "2026-12-24",
       "rvolLookback": 20,
-      "priceSource": "yahoo_closing_quote",
-      "priceRecovery": {
-        "ticker": "XLV",
-        "market_date": "2026-12-24",
-        "method": "yahoo_regular_market_quote_at_exact_close",
-        "quote_time_utc": "2026-12-24T18:00:00+00:00",
-        "source_field": "meta.regularMarketPrice",
-        "price": 181.48,
-        "reason": "daily Close and Adj Close were null",
-        "adjustment_basis": "latest session factor 1; prior adjusted series from same response",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/XLV"
-      },
+      "priceSource": "yahoo_adjusted_daily_history",
       "darkPool": null,
       "darkPoolStatus": "unavailable",
       "darkPoolDate": null,
@@ -415,7 +179,7 @@
       "darkPoolSource": "https://chartexchange.com/symbol/nyse-xlv/exchange-volume/",
       "darkPoolMetric": "off_exchange_day_pct",
       "darkPoolError": "Ticker-specific off-exchange summary not found",
-      "darkPoolAttempts": 2
+      "darkPoolAttempts": 3
     },
     {
       "ticker": "XLE",
@@ -425,24 +189,13 @@
       "return": 0.88,
       "change": "+0.54",
       "alpha": 0.09,
-      "volume": 10345279,
+      "volume": 10345300,
       "rvol": 0.34,
       "rvolExact": true,
       "signal": "NEUTRAL",
       "market_date": "2026-12-24",
       "rvolLookback": 20,
-      "priceSource": "yahoo_closing_quote",
-      "priceRecovery": {
-        "ticker": "XLE",
-        "market_date": "2026-12-24",
-        "method": "yahoo_regular_market_quote_at_exact_close",
-        "quote_time_utc": "2026-12-24T18:00:00+00:00",
-        "source_field": "meta.regularMarketPrice",
-        "price": 62.08,
-        "reason": "daily Close and Adj Close were null",
-        "adjustment_basis": "latest session factor 1; prior adjusted series from same response",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/XLE"
-      },
+      "priceSource": "yahoo_adjusted_daily_history",
       "darkPool": null,
       "darkPoolStatus": "unavailable",
       "darkPoolDate": null,
@@ -460,24 +213,13 @@
       "return": 0.78,
       "change": "+0.34",
       "alpha": -0.0,
-      "volume": 6449502,
+      "volume": 6449500,
       "rvol": 0.3,
       "rvolExact": true,
       "signal": "NEUTRAL",
       "market_date": "2026-12-24",
       "rvolLookback": 20,
-      "priceSource": "yahoo_closing_quote",
-      "priceRecovery": {
-        "ticker": "XLU",
-        "market_date": "2026-12-24",
-        "method": "yahoo_regular_market_quote_at_exact_close",
-        "quote_time_utc": "2026-12-24T18:00:00+00:00",
-        "source_field": "meta.regularMarketPrice",
-        "price": 43.69,
-        "reason": "daily Close and Adj Close were null",
-        "adjustment_basis": "latest session factor 1; prior adjusted series from same response",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/XLU"
-      },
+      "priceSource": "yahoo_adjusted_daily_history",
       "darkPool": null,
       "darkPoolStatus": "unavailable",
       "darkPoolDate": null,
@@ -495,24 +237,13 @@
       "return": 0.72,
       "change": "+0.64",
       "alpha": -0.06,
-      "volume": 4363834,
+      "volume": 4363800,
       "rvol": 0.27,
       "rvolExact": true,
       "signal": "NEUTRAL",
       "market_date": "2026-12-24",
       "rvolLookback": 20,
-      "priceSource": "yahoo_closing_quote",
-      "priceRecovery": {
-        "ticker": "XLP",
-        "market_date": "2026-12-24",
-        "method": "yahoo_regular_market_quote_at_exact_close",
-        "quote_time_utc": "2026-12-24T18:00:00+00:00",
-        "source_field": "meta.regularMarketPrice",
-        "price": 89.01,
-        "reason": "daily Close and Adj Close were null",
-        "adjustment_basis": "latest session factor 1; prior adjusted series from same response",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/XLP"
-      },
+      "priceSource": "yahoo_adjusted_daily_history",
       "darkPool": null,
       "darkPoolStatus": "unavailable",
       "darkPoolDate": null,
@@ -520,7 +251,7 @@
       "darkPoolSource": "https://chartexchange.com/symbol/nyse-xlp/exchange-volume/",
       "darkPoolMetric": "off_exchange_day_pct",
       "darkPoolError": "Ticker-specific off-exchange summary not found",
-      "darkPoolAttempts": 1
+      "darkPoolAttempts": 2
     },
     {
       "ticker": "XLI",
@@ -530,24 +261,13 @@
       "return": 0.65,
       "change": "+1.09",
       "alpha": -0.14,
-      "volume": 2826764,
+      "volume": 2826800,
       "rvol": 0.33,
       "rvolExact": true,
       "signal": "NEUTRAL",
       "market_date": "2026-12-24",
       "rvolLookback": 20,
-      "priceSource": "yahoo_closing_quote",
-      "priceRecovery": {
-        "ticker": "XLI",
-        "market_date": "2026-12-24",
-        "method": "yahoo_regular_market_quote_at_exact_close",
-        "quote_time_utc": "2026-12-24T18:00:00+00:00",
-        "source_field": "meta.regularMarketPrice",
-        "price": 169.66,
-        "reason": "daily Close and Adj Close were null",
-        "adjustment_basis": "latest session factor 1; prior adjusted series from same response",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/XLI"
-      },
+      "priceSource": "yahoo_adjusted_daily_history",
       "darkPool": null,
       "darkPoolStatus": "unavailable",
       "darkPoolDate": null,
@@ -565,24 +285,13 @@
       "return": 0.59,
       "change": "+0.18",
       "alpha": -0.2,
-      "volume": 1988684,
+      "volume": 1988700,
       "rvol": 0.47,
       "rvolExact": true,
       "signal": "NEUTRAL",
       "market_date": "2026-12-24",
       "rvolLookback": 20,
-      "priceSource": "yahoo_closing_quote",
-      "priceRecovery": {
-        "ticker": "URA",
-        "market_date": "2026-12-24",
-        "method": "yahoo_regular_market_quote_at_exact_close",
-        "quote_time_utc": "2026-12-24T18:00:00+00:00",
-        "source_field": "meta.regularMarketPrice",
-        "price": 30.71,
-        "reason": "daily Close and Adj Close were null",
-        "adjustment_basis": "latest session factor 1; prior adjusted series from same response",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/URA"
-      },
+      "priceSource": "yahoo_adjusted_daily_history",
       "darkPool": null,
       "darkPoolStatus": "unavailable",
       "darkPoolDate": null,
@@ -600,24 +309,13 @@
       "return": 0.45,
       "change": "+0.75",
       "alpha": -0.34,
-      "volume": 3610134,
+      "volume": 3610100,
       "rvol": 0.29,
       "rvolExact": true,
       "signal": "NEUTRAL",
       "market_date": "2026-12-24",
       "rvolLookback": 20,
-      "priceSource": "yahoo_closing_quote",
-      "priceRecovery": {
-        "ticker": "XLK",
-        "market_date": "2026-12-24",
-        "method": "yahoo_regular_market_quote_at_exact_close",
-        "quote_time_utc": "2026-12-24T18:00:00+00:00",
-        "source_field": "meta.regularMarketPrice",
-        "price": 167.56,
-        "reason": "daily Close and Adj Close were null",
-        "adjustment_basis": "latest session factor 1; prior adjusted series from same response",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/XLK"
-      },
+      "priceSource": "yahoo_adjusted_daily_history",
       "darkPool": null,
       "darkPoolStatus": "unavailable",
       "darkPoolDate": null,
@@ -641,18 +339,7 @@
       "signal": "NEUTRAL",
       "market_date": "2026-12-24",
       "rvolLookback": 20,
-      "priceSource": "yahoo_closing_quote",
-      "priceRecovery": {
-        "ticker": "XBI",
-        "market_date": "2026-12-24",
-        "method": "yahoo_regular_market_quote_at_exact_close",
-        "quote_time_utc": "2026-12-24T18:00:00+00:00",
-        "source_field": "meta.regularMarketPrice",
-        "price": 157.14,
-        "reason": "daily Close and Adj Close were null",
-        "adjustment_basis": "latest session factor 1; prior adjusted series from same response",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/XBI"
-      },
+      "priceSource": "yahoo_adjusted_daily_history",
       "darkPool": null,
       "darkPoolStatus": "unavailable",
       "darkPoolDate": null,
@@ -670,24 +357,13 @@
       "return": -0.67,
       "change": "-3.03",
       "alpha": -1.46,
-      "volume": 4497731,
+      "volume": 4497700,
       "rvol": 0.46,
       "rvolExact": true,
       "signal": "DISTRIBUTION",
       "market_date": "2026-12-24",
       "rvolLookback": 20,
-      "priceSource": "yahoo_closing_quote",
-      "priceRecovery": {
-        "ticker": "SMH",
-        "market_date": "2026-12-24",
-        "method": "yahoo_regular_market_quote_at_exact_close",
-        "quote_time_utc": "2026-12-24T18:00:00+00:00",
-        "source_field": "meta.regularMarketPrice",
-        "price": 448.65,
-        "reason": "daily Close and Adj Close were null",
-        "adjustment_basis": "latest session factor 1; prior adjusted series from same response",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/SMH"
-      },
+      "priceSource": "yahoo_adjusted_daily_history",
       "darkPool": null,
       "darkPoolStatus": "unavailable",
       "darkPoolDate": null,
@@ -746,7 +422,7 @@
           "kind": "AI ETF",
           "date": "2026-12-24",
           "price": 56.17,
-          "volume": 370050,
+          "volume": 370100,
           "rvol": 0.49,
           "returns": {
             "1": 0.41,
@@ -761,26 +437,30 @@
           "status": "available",
           "missing_close_dates": [],
           "missing_volume_dates": [],
-          "source": "yahoo_closing_quote",
-          "priceRecovery": {
-            "ticker": "ARTY",
-            "market_date": "2026-12-24",
-            "method": "yahoo_regular_market_quote_at_exact_close",
-            "quote_time_utc": "2026-12-24T18:00:00+00:00",
-            "source_field": "meta.regularMarketPrice",
-            "price": 56.17,
-            "reason": "daily Close and Adj Close were null",
-            "adjustment_basis": "latest session factor 1; prior adjusted series from same response",
-            "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/ARTY"
-          }
+          "source": "yahoo_adjusted_daily_history"
         },
         {
           "ticker": "AIQ",
           "name": "AIQ",
           "kind": "AI ETF",
           "date": "2026-12-24",
-          "status": "unavailable",
-          "error": "Closing quote is stale, intraday, or after-hours"
+          "price": 59.82,
+          "volume": 538100,
+          "rvol": 0.41,
+          "returns": {
+            "1": 0.72,
+            "5": 2.87,
+            "20": 11.85
+          },
+          "vs_spy": {
+            "1": -0.06,
+            "5": -0.4,
+            "20": 8.24
+          },
+          "status": "available",
+          "missing_close_dates": [],
+          "missing_volume_dates": [],
+          "source": "yahoo_adjusted_daily_history"
         },
         {
           "ticker": "SMH",
@@ -788,7 +468,7 @@
           "kind": "半導體 ETF",
           "date": "2026-12-24",
           "price": 448.65,
-          "volume": 4497731,
+          "volume": 4497700,
           "rvol": 0.46,
           "returns": {
             "1": -0.67,
@@ -803,18 +483,7 @@
           "status": "available",
           "missing_close_dates": [],
           "missing_volume_dates": [],
-          "source": "yahoo_closing_quote",
-          "priceRecovery": {
-            "ticker": "SMH",
-            "market_date": "2026-12-24",
-            "method": "yahoo_regular_market_quote_at_exact_close",
-            "quote_time_utc": "2026-12-24T18:00:00+00:00",
-            "source_field": "meta.regularMarketPrice",
-            "price": 448.65,
-            "reason": "daily Close and Adj Close were null",
-            "adjustment_basis": "latest session factor 1; prior adjusted series from same response",
-            "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/SMH"
-          }
+          "source": "yahoo_adjusted_daily_history"
         },
         {
           "ticker": "NVDA",
@@ -822,7 +491,7 @@
           "kind": "股票",
           "date": "2026-12-24",
           "price": 141.83,
-          "volume": 116821516,
+          "volume": 116821500,
           "rvol": 0.42,
           "returns": {
             "1": 0.72,
@@ -837,34 +506,53 @@
           "status": "available",
           "missing_close_dates": [],
           "missing_volume_dates": [],
-          "source": "yahoo_closing_quote",
-          "priceRecovery": {
-            "ticker": "NVDA",
-            "market_date": "2026-12-24",
-            "method": "yahoo_regular_market_quote_at_exact_close",
-            "quote_time_utc": "2026-12-24T18:00:00+00:00",
-            "source_field": "meta.regularMarketPrice",
-            "price": 141.83,
-            "reason": "daily Close and Adj Close were null",
-            "adjustment_basis": "latest session factor 1; prior adjusted series from same response",
-            "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/NVDA"
-          }
+          "source": "yahoo_adjusted_daily_history"
         },
         {
           "ticker": "AMD",
           "name": "AMD",
           "kind": "股票",
           "date": "2026-12-24",
-          "status": "unavailable",
-          "error": "Closing quote is stale, intraday, or after-hours"
+          "price": 481.1,
+          "volume": 9152000,
+          "rvol": 0.34,
+          "returns": {
+            "1": -1.34,
+            "5": -5.14,
+            "20": 18.49
+          },
+          "vs_spy": {
+            "1": -2.13,
+            "5": -8.41,
+            "20": 14.87
+          },
+          "status": "available",
+          "missing_close_dates": [],
+          "missing_volume_dates": [],
+          "source": "yahoo_adjusted_daily_history"
         },
         {
           "ticker": "AVGO",
           "name": "Broadcom",
           "kind": "股票",
           "date": "2026-12-24",
-          "status": "unavailable",
-          "error": "Closing quote is stale, intraday, or after-hours"
+          "price": 398.38,
+          "volume": 9754900,
+          "rvol": 0.28,
+          "returns": {
+            "1": -0.32,
+            "5": 2.59,
+            "20": 32.66
+          },
+          "vs_spy": {
+            "1": -1.11,
+            "5": -0.68,
+            "20": 29.04
+          },
+          "status": "available",
+          "missing_close_dates": [],
+          "missing_volume_dates": [],
+          "source": "yahoo_adjusted_daily_history"
         },
         {
           "ticker": "PLTR",
@@ -872,7 +560,7 @@
           "kind": "股票",
           "date": "2026-12-24",
           "price": 208.16,
-          "volume": 7639912,
+          "volume": 7639900,
           "rvol": 0.39,
           "returns": {
             "1": 0.16,
@@ -887,26 +575,30 @@
           "status": "available",
           "missing_close_dates": [],
           "missing_volume_dates": [],
-          "source": "yahoo_closing_quote",
-          "priceRecovery": {
-            "ticker": "PLTR",
-            "market_date": "2026-12-24",
-            "method": "yahoo_regular_market_quote_at_exact_close",
-            "quote_time_utc": "2026-12-24T18:00:00+00:00",
-            "source_field": "meta.regularMarketPrice",
-            "price": 208.16,
-            "reason": "daily Close and Adj Close were null",
-            "adjustment_basis": "latest session factor 1; prior adjusted series from same response",
-            "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/PLTR"
-          }
+          "source": "yahoo_adjusted_daily_history"
         },
         {
           "ticker": "MSFT",
           "name": "Microsoft",
           "kind": "股票",
           "date": "2026-12-24",
-          "status": "unavailable",
-          "error": "Closing quote is stale, intraday, or after-hours"
+          "price": 466.63,
+          "volume": 7264200,
+          "rvol": 0.26,
+          "returns": {
+            "1": 1.4,
+            "5": 6.25,
+            "20": -4.76
+          },
+          "vs_spy": {
+            "1": 0.61,
+            "5": 2.98,
+            "20": -8.38
+          },
+          "status": "available",
+          "missing_close_dates": [],
+          "missing_volume_dates": [],
+          "source": "yahoo_adjusted_daily_history"
         }
       ]
     },
@@ -931,8 +623,23 @@
           "name": "IBIT",
           "kind": "現貨 Bitcoin ETP",
           "date": "2026-12-24",
-          "status": "unavailable",
-          "error": "Closing quote is stale, intraday, or after-hours"
+          "price": 28.1,
+          "volume": 66728100,
+          "rvol": 0.78,
+          "returns": {
+            "1": 5.36,
+            "5": 7.87,
+            "20": -17.52
+          },
+          "vs_spy": {
+            "1": 4.57,
+            "5": 4.6,
+            "20": -21.14
+          },
+          "status": "available",
+          "missing_close_dates": [],
+          "missing_volume_dates": [],
+          "source": "yahoo_adjusted_daily_history"
         },
         {
           "ticker": "FBTC",
@@ -940,7 +647,7 @@
           "kind": "現貨 Bitcoin ETP",
           "date": "2026-12-24",
           "price": 43.12,
-          "volume": 7172921,
+          "volume": 7172900,
           "rvol": 0.79,
           "returns": {
             "1": 5.15,
@@ -955,50 +662,99 @@
           "status": "available",
           "missing_close_dates": [],
           "missing_volume_dates": [],
-          "source": "yahoo_closing_quote",
-          "priceRecovery": {
-            "ticker": "FBTC",
-            "market_date": "2026-12-24",
-            "method": "yahoo_regular_market_quote_at_exact_close",
-            "quote_time_utc": "2026-12-24T18:00:00+00:00",
-            "source_field": "meta.regularMarketPrice",
-            "price": 43.12,
-            "reason": "daily Close and Adj Close were null",
-            "adjustment_basis": "latest session factor 1; prior adjusted series from same response",
-            "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/FBTC"
-          }
+          "source": "yahoo_adjusted_daily_history"
         },
         {
           "ticker": "BKCH",
           "name": "BKCH",
           "kind": "區塊鏈股票 ETF",
           "date": "2026-12-24",
-          "status": "unavailable",
-          "error": "Closing quote is stale, intraday, or after-hours"
+          "price": 37.73,
+          "volume": 25200,
+          "rvol": 0.37,
+          "returns": {
+            "1": 3.04,
+            "5": 4.66,
+            "20": 4.46
+          },
+          "vs_spy": {
+            "1": 2.25,
+            "5": 1.39,
+            "20": 0.84
+          },
+          "status": "available",
+          "missing_close_dates": [],
+          "missing_volume_dates": [],
+          "source": "yahoo_adjusted_daily_history"
         },
         {
           "ticker": "COIN",
           "name": "Coinbase",
           "kind": "股票",
           "date": "2026-12-24",
-          "status": "unavailable",
-          "error": "Closing quote is stale, intraday, or after-hours"
+          "price": 101.72,
+          "volume": 5863500,
+          "rvol": 0.56,
+          "returns": {
+            "1": 3.55,
+            "5": 9.53,
+            "20": -1.93
+          },
+          "vs_spy": {
+            "1": 2.76,
+            "5": 6.26,
+            "20": -5.55
+          },
+          "status": "available",
+          "missing_close_dates": [],
+          "missing_volume_dates": [],
+          "source": "yahoo_adjusted_daily_history"
         },
         {
           "ticker": "MSTR",
           "name": "Strategy",
           "kind": "股票",
           "date": "2026-12-24",
-          "status": "unavailable",
-          "error": "Closing quote is stale, intraday, or after-hours"
+          "price": 65.9,
+          "volume": 34265700,
+          "rvol": 0.89,
+          "returns": {
+            "1": 7.31,
+            "5": 12.07,
+            "20": -17.58
+          },
+          "vs_spy": {
+            "1": 6.52,
+            "5": 8.81,
+            "20": -21.2
+          },
+          "status": "available",
+          "missing_close_dates": [],
+          "missing_volume_dates": [],
+          "source": "yahoo_adjusted_daily_history"
         },
         {
           "ticker": "MARA",
           "name": "MARA",
           "kind": "股票",
           "date": "2026-12-24",
-          "status": "unavailable",
-          "error": "Closing quote is stale, intraday, or after-hours"
+          "price": 4.9,
+          "volume": 17828200,
+          "rvol": 0.49,
+          "returns": {
+            "1": 2.73,
+            "5": 4.26,
+            "20": -9.59
+          },
+          "vs_spy": {
+            "1": 1.94,
+            "5": 0.99,
+            "20": -13.21
+          },
+          "status": "available",
+          "missing_close_dates": [],
+          "missing_volume_dates": [],
+          "source": "yahoo_adjusted_daily_history"
         },
         {
           "ticker": "RIOT",
@@ -1006,7 +762,7 @@
           "kind": "股票",
           "date": "2026-12-24",
           "price": 17.63,
-          "volume": 5002106,
+          "volume": 5002100,
           "rvol": 0.31,
           "returns": {
             "1": -1.01,
@@ -1021,18 +777,7 @@
           "status": "available",
           "missing_close_dates": [],
           "missing_volume_dates": [],
-          "source": "yahoo_closing_quote",
-          "priceRecovery": {
-            "ticker": "RIOT",
-            "market_date": "2026-12-24",
-            "method": "yahoo_regular_market_quote_at_exact_close",
-            "quote_time_utc": "2026-12-24T18:00:00+00:00",
-            "source_field": "meta.regularMarketPrice",
-            "price": 17.63,
-            "reason": "daily Close and Adj Close were null",
-            "adjustment_basis": "latest session factor 1; prior adjusted series from same response",
-            "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/RIOT"
-          }
+          "source": "yahoo_adjusted_daily_history"
         }
       ]
     }
