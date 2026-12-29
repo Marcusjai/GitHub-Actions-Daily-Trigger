@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29 03:57:15 UTC",
+  "last_updated": "2026-12-29 04:17:00 UTC",
   "market_date": "2026-12-28",
   "data_quality": "partial",
   "missing_off_exchange": [
@@ -26,7 +26,7 @@
     "expected_market_date": "2026-12-28",
     "first_required_session": "2026-11-27",
     "required_sessions": 21,
-    "asof_utc": "2026-12-29T03:55:14.306750+00:00",
+    "asof_utc": "2026-12-29T04:15:01.091839+00:00",
     "publication_buffer_minutes": 30,
     "recovered_tickers": [],
     "closing_quote_recoveries": [],
